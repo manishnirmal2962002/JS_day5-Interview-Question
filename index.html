@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Interview Question Day5</title>
+</head>
+<body>
+    <h3>Q1.What is the spread operator?</h3>
+    <p>Ans:- The spread operator (...) is used to expand elements of arrays or objects into individual values, making copying, merging, and function argument handling easier in JavaScript.</p>
+    <h3>Q2.What are closures? Give an example of closure</h3>
+    <p>Ans:-A closure is a function that remembers and accesses variables from its outer scope even after the outer function has finished execution. <pre>function outerFunction() {
+  let count = 0;
+
+  function innerFunction() {
+    count++;
+    console.log(count);
+  }
+
+  return innerFunction;
+}
+
+const counter = outerFunction();
+
+counter(); 
+counter(); 
+counter(); </pre> </p>
+<h3>Q3.Explain call(), apply() and, bind() methods. Give an example.</h3>
+<p>Ans:-call() and apply() invoke a function immediately with a specified this, while bind() returns a new function with a permanently bound this value.</p>
+<h3>Q4.What is the use of setTimeout()?</h3>
+<p>Ans:-SetTimeout() is used to execute a function after a specified delay (in milliseconds). <pre>Example:
+setTimeout(() => {
+  console.log("Hello after 2 seconds");
+}, 2000);</pre> </p>
+<h3>Q5.What is the Event Loop and Call Stack?</h3>
+<p>Ans:- Call Stack <pre>1.A data structure that keeps track of function calls
+2.Executes one function at a time
+3.Follows LIFO (Last In, First Out)
+
+🔹 Event Loop:-
+
+1.Continuously checks
+2.Is the call stack empty?
+3.If yes → moves tasks from the callback queue to the call stack.
+4.Enables non-blocking async behavior in JavaScript</pre></p>
+
+<h3>Q6.What are Promises and why do we need them?</h3>
+<p>Ans:-A Promise represents the eventual completion or failure of an asynchronous operation. <pre>
+
+Promise States:
+
+1.pending.
+2.fulfilled.
+3.rejected.
+
+Why we need Promises:
+
+✔ Handle async code cleanly
+✔ Avoid callback hell
+✔ Better error handling</pre></p>
+<h3>Q7.What is the purpose of async/await keywords?</h3>
+<p>Ans:-async/await makes asynchronous code look and behave like synchronous code, improving readability. <pre>
+
+Purpose:
+
+1.Simplifies promise handling
+2.Avoids .then() chaining
+3.Easier error handling using try...catch</pre></p>
+<h3>Q8.What are Pure Functions?</h3>
+<p>Ans:-Always returns the same output for the same input..
+Has no side effects (no global variables, no DOM manipulation)</p>
+<h3>Q10.What is the Temporal Dead Zone (TDZ)?</h3>
+<p>Ans:-TDZ is the time between variable declaration and initialization when using let and const.</p>
+<h3>11.What is the for...in loop in JavaScript?</h3>
+<p>Ans:-for...in is used to iterate over enumerable properties of an object. <pre>const user = { name: "Manish", age: 22 };
+
+for (let key in user) {
+  console.log(key, user[key]);
+}
+</pre> </p>
+
+    <script src="./script.js"></script>
+</body>
+</html>
